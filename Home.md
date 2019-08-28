@@ -17,3 +17,6 @@ O Projeto se trata de um módulo de integração com o sistema de notas da Prefe
    * Cancelando 
    * Emitindo Lote
    * Cancelando Lote 
+1. Guia
+   * Consultando guia
+   * Emitindo Guia
