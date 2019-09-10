@@ -4,7 +4,7 @@ O Projeto se trata de um módulo de integração com o sistema de notas da Prefe
 1. [Instanciando a Classe](Instanciando-a-classe)
 1. NFe 
    * Consultando CNPJ
-   * Consultando uma Nota Existente
+   * [Consultando uma Nota Existente](Consultando-Notas)
    * Consultando um Lote
    * Emitindo RPS
    * Emitindo Lote RPS
