@@ -1,10 +1,10 @@
-Para Instanciar a classe será necessário o CNPJ do Emissor,Inscrição Municipal, um certificado digital e a senha do mesmo
+Para instanciar a classe é necessário informar o CNPJ, o Certificado do Emissor e a senha do mesmo. No caso do caminho do Certificado pode ser utilizado o arquivo '.pfx' ou '.pem'
 
 ```php
   // Instanciando a Classe
-  $nfSP = new NotaFiscal([
+  $nfSP = new NotaFiscalSP([
       'cnpj' => '00000000000000',
-      'im' => '123123',
+      'im' => '012132', // Inscrição Municipal
       'certificate' => 'path/to/certificate.pfx',
       'certificatePass' => '000000'
   ]);
@@ -14,7 +14,7 @@ Para Instanciar a classe será necessário o CNPJ do Emissor,Inscrição Municip
 
 ```php
   // Instanciando a Classe sem a Inscrição municipal
-  $nfSP = new NotaFiscal([
+  $nfSP = new NotaFiscalSP([
       'cnpj' => '00000000000000',
       'certificate' => 'path/to/certificate.pfx',
       'certificatePass' => '000000'
